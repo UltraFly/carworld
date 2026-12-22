@@ -30,10 +30,6 @@ using namespace std;
 #define HGL_EXT_COMPILED_VERTEX_ARRAYS_DEFAULT	true
 #define HGL_FINISH_DEFAULT						false
 
-//gl_list macros
-#define HGL_DELETE_LIST(x) {if ((x)!=0) {glDeleteLists((x),1); (x) = 0;}}
-#define HGL_NEW_LIST(x) {HGL_DELETE_LIST(x); (x) = glGenLists(1); glNewList((x), GL_COMPILE);}
-
 //texture macros
 #define HGL_DELETE_TEXTURE(x) {if ((x)!=0) {glDeleteTextures(1,&(x)); (x) = 0;}}
 
@@ -81,13 +77,19 @@ public:
 	static void Rotate(REAL teta, const Point<3,GLfloat> &Axe);	//rotate in rad around axe
 	static inline void Scale(REAL scale)
 		{glScalef(scale,scale,scale);}
-	static void LockArrays(int first, size_t count);
-	static void UnlockArrays();
 	static inline void Begin(int type)
 		{glBegin((GLenum)type);}
 	static inline void End()
 		{glEnd();}
 	static void Finish();
+
+	// OpenGL buffer objects
+	static bool HasBufferObjects();
+	static void GenBuffers(GLsizei count, GLuint *buffers);
+	static void BindBuffer(GLenum target, GLuint buffer);
+	static void BufferData(GLenum target, GLsizeiptr size, const void *data, GLenum usage);
+	static void DeleteBuffers(GLsizei count, const GLuint *buffers);
+
 	static ostream &PrintVersion(ostream &out);
 	static ostream &PrintExtentions(ostream &out);
 	static ostream &PrintDebug(ostream &out);
@@ -132,9 +134,13 @@ private:
 private:
 //the window this object is associated with:
 	HWindow *m_window;
-//pointers to extention functions
-	PFNGLLOCKARRAYSEXTPROC glLockArrays;
-	PFNGLUNLOCKARRAYSEXTPROC glUnlockArrays;
+
+	// OpenGL buffer functions for this context
+	PFNGLGENBUFFERSPROC    glGenBuffers = nullptr;
+	PFNGLBINDBUFFERPROC    glBindBuffer = nullptr;
+	PFNGLBUFFERDATAPROC    glBufferData = nullptr;
+	PFNGLDELETEBUFFERSPROC glDeleteBuffers = nullptr;
+
 //members
 	static Hgl *curr;
 	map<string,Texture::Reference> LoadedTextures;

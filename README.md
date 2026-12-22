@@ -122,6 +122,17 @@ When a physical input device is selected, CarWorld enables its continuous
 constant-force effect when SDL reports compatible haptic support. Detection or
 runtime errors are written to the application log.
 
+### Optimized mesh rendering
+
+Use `set gl_use_opt 1` in the console or in `carworld.cfg` to enable indexed
+vertex buffers. CarWorld uploads each mesh on first use and reuses it for
+both regular drawing and shadows. OpenGL 1.5 buffer functions are required.
+If they are unavailable or a mesh upload fails, CarWorld uses immediate mode.
+
+Use `set gl_use_opt 0` to switch back to immediate mode (the default).
+The legacy `gl_vertex_arrays` and `gl_ext_compiled_vertex_array` settings
+are still accepted and saved. They do not control the buffer renderer.
+
 ## Networking
 
 Network play uses SDL3_net datagram sockets and is enabled by default. It can

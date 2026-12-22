@@ -206,9 +206,8 @@ CarWorldClient::~CarWorldClient()
 	delete FakeJoystick;
 	for (map<string,HExecutable *>::iterator I = m_Executables.begin(); I != m_Executables.end() ; I++)
 		delete (*I).second;
-	delete m_CarWorld;
-
 	m_Hgl->MakeCurrent();
+	delete m_CarWorld;
 	delete m_Hgl;
 	m_Hgl = NULL;
 

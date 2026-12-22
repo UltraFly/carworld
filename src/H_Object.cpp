@@ -3,6 +3,8 @@
 #include <string.h>
 
 #include <algorithm>
+#include <cstddef>
+#include <limits>
 
 #include "H_Graphics.h"
 #include "H_Object.h"
@@ -123,7 +125,7 @@ void OFFObject::Buffer::SetTexture(const char *ATextureName)
 
 void OFFObject::Buffer::ReturnOffObject(OFFObject &tmp)
 {
-	tmp.MyTexture = (TextureName.empty()) ? NULL : new Texture(TextureName.c_str());
+	tmp.MyTexture = TextureName.empty() ? nullptr : make_shared<Texture>(TextureName.c_str());
 	tmp.Allocate(Vertexes.size(), Polygons.size());
 
 	copy(Vertexes.begin(), Vertexes.end(), tmp.MyOFFVertexes.begin());
@@ -134,11 +136,7 @@ void OFFObject::Buffer::ReturnOffObject(OFFObject &tmp)
 
 //CLASS OFFObject:
 OFFObject::OFFObject() :
-	IsSmooth(true),
-	AllSameColor(true), //BUG this var is not updated
-	MyTexture(NULL),
-	CompiledList(0),
-	CompiledList_NoMaterial(0)
+	IsSmooth(true)
 {}
 
 OFFObject::~OFFObject()
@@ -154,10 +152,8 @@ void OFFObject::Allocate(size_t NbVertexs, size_t NbPolygons)
 
 void OFFObject::Release()
 {
-	delete MyTexture;
-	MyTexture = NULL;
-	HGL_DELETE_LIST(CompiledList);
-	HGL_DELETE_LIST(CompiledList_NoMaterial);
+	MyTexture.reset();
+	MyBuffers.reset();
 }
 
 
@@ -188,8 +184,7 @@ void OFFObject::readfile(const char* FileName)
 			string TextureName;
 			ReadTextLine(infile, TextureName);
 			string TextureFile = PathOf(FileName)+'/'+TextureName;
-			//H_NEW_ONE(MyTexture, Texture((char*)TextureFile));
-			MyTexture = new Texture(TextureFile.c_str());
+			MyTexture = make_shared<Texture>(TextureFile.c_str());
 		}
 		unsigned int NVERTICES, NFACES, NEDGES;
 		infile >> NVERTICES >> NFACES >> NEDGES;
@@ -272,8 +267,7 @@ void OFFObject::InitMyData()
 {
 	unsigned int i,j;
 
-	HGL_DELETE_LIST(CompiledList);
-	HGL_DELETE_LIST(CompiledList_NoMaterial);
+	MyBuffers.reset();
 
 	//init the polygon normals
 	for (i=0 ; i<MyOFFPolygons.size() ; i++)
@@ -289,23 +283,6 @@ void OFFObject::InitMyData()
 
 	for (i=0 ; i<MyOFFVertexes.size() ; i++)
 		MyOFFVertexes[i].Normal.normalize();
-	
-	//figure out the number of triangles in the object
-	size_t NumTriangles = 0;
-	for (i=0 ; i<MyOFFPolygons.size() ; i++)
-		NumTriangles += MyOFFPolygons[i].IndexVertexes.size() - 2;
-	//now fill in NumTriangles with the correct indexes
-	TriIndexes.resize(3*NumTriangles);
-	int current = 0;
-	for (i=0 ; i<MyOFFPolygons.size() ; i++)
-	{
-		for (j=1 ; j<MyOFFPolygons[i].IndexVertexes.size()-1 ; j++)
-		{
-			TriIndexes[current++] = MyOFFPolygons[i].IndexVertexes[0];
-			TriIndexes[current++] = MyOFFPolygons[i].IndexVertexes[j];
-			TriIndexes[current++] = MyOFFPolygons[i].IndexVertexes[j+1];
-		}
-	}
 }
 
 void OFFObject::Center()
@@ -360,16 +337,149 @@ void OFFObject::draw(const Ref &Position)
 	glPopMatrix();
 }
 
+namespace
+{
+	struct MeshVertex
+	{
+		Point3D position, normal;
+		Point2D uv;
+		Color color;
+	};
+}
+
+// Copies can share the immutable upload until InitMyData invalidates it.
+struct OFFObject::MeshBuffers
+{
+	GLuint VertexBuffer = 0;
+	GLuint IndexBuffer = 0;
+	GLsizei IndexCount = 0;
+
+	~MeshBuffers()
+	{
+		if (VertexBuffer || IndexBuffer)
+		{
+			const GLuint names[] = {VertexBuffer, IndexBuffer};
+			Hgl::DeleteBuffers(2, names);
+		}
+	}
+
+	void Bind() const
+	{
+		Hgl::BindBuffer(GL_ARRAY_BUFFER, VertexBuffer);
+		Hgl::BindBuffer(GL_ELEMENT_ARRAY_BUFFER, IndexBuffer);
+	}
+
+	bool Upload(const vector<MeshVertex> &vertices, const vector<GLuint> &indices)
+	{
+		if (indices.empty() || indices.size() > std::numeric_limits<GLsizei>::max())
+			return false;
+
+		Hgl::PurgeError();
+		GLuint names[2] = {};
+		Hgl::GenBuffers(2, names);
+		if (names[0] && names[1])
+		{
+			Hgl::BindBuffer(GL_ARRAY_BUFFER, names[0]);
+			Hgl::BufferData(GL_ARRAY_BUFFER, vertices.size() * sizeof(MeshVertex),
+				vertices.data(), GL_STATIC_DRAW);
+			Hgl::BindBuffer(GL_ELEMENT_ARRAY_BUFFER, names[1]);
+			Hgl::BufferData(GL_ELEMENT_ARRAY_BUFFER, indices.size() * sizeof(GLuint),
+				indices.data(), GL_STATIC_DRAW);
+		}
+		if (glGetError() != GL_NO_ERROR || !names[0] || !names[1])
+		{
+			Hgl::DeleteBuffers(2, names);
+			cout << "Mesh upload failed, using immediate mode.\n";
+			return false;
+		}
+		VertexBuffer = names[0];
+		IndexBuffer = names[1];
+		IndexCount = static_cast<GLsizei>(indices.size());
+		return true;
+	}
+};
+
+bool OFFObject::BuildBuffers()
+{
+	vector<MeshVertex> vertices;
+	vector<GLuint> indices;
+	vertices.reserve(MyOFFVertexes.size());
+	indices.reserve(3 * MyOFFPolygons.size());
+
+	// Reuse source vertices unless a face changes their normal or color.
+	constexpr GLuint unused = std::numeric_limits<GLuint>::max();
+	vector<GLuint> last(MyOFFVertexes.size(), unused);
+	for (const Polygon &face : MyOFFPolygons)
+	{
+		if (face.IndexVertexes.size() < 3) continue;
+		const Color &color = MyTexture ? White : face.MyColor;
+		GLuint first = 0, previous = 0;
+		for (size_t i = 0; i < face.IndexVertexes.size(); ++i)
+		{
+			const GLuint source = face.IndexVertexes[i];
+			const Vertex &v = MyOFFVertexes[source];
+			const Point3D &normal = IsSmooth ? v.Normal : face.Normal;
+			GLuint &current = last[source];
+			if (current == unused || vertices[current].normal != normal || vertices[current].color != color)
+			{
+				current = static_cast<GLuint>(vertices.size());
+				vertices.push_back({v.Position, normal, MyTexture ? v.TexCoord : Point2D(0,0), color});
+			}
+			if (i == 0) first = current;
+			if (i >= 2)
+			{
+				indices.push_back(first);
+				indices.push_back(previous);
+				indices.push_back(current);
+			}
+			previous = current;
+		}
+	}
+
+	// An empty cache records a failed upload until the mesh changes.
+	MyBuffers = make_shared<MeshBuffers>();
+	return MyBuffers->Upload(vertices, indices);
+}
+
 void OFFObject::GLdraw(bool UseMaterial)
 {
-	//do we have to build the lists?
-	if (!CompiledList) BuildCompiledLists();
+	if (!Hgl::HasBufferObjects() || (MyBuffers && !MyBuffers->IndexCount))
+		return GLdraw_NoOpt(UseMaterial);
 
-	//call the right list
+	glPushClientAttrib(GL_CLIENT_VERTEX_ARRAY_BIT);
+	if (MyBuffers)
+		MyBuffers->Bind();
+	else if (!BuildBuffers())
+	{
+		glPopClientAttrib();
+		return GLdraw_NoOpt(UseMaterial);
+	}
+
+	glPushAttrib(GL_CURRENT_BIT);
+	glEnableClientState(GL_VERTEX_ARRAY);
+	glVertexPointer(3, GL_FLOAT, sizeof(MeshVertex), nullptr);
+	glDisableClientState(GL_NORMAL_ARRAY);
+	glDisableClientState(GL_COLOR_ARRAY);
+	glDisableClientState(GL_TEXTURE_COORD_ARRAY);
+	// Shadows use the caller's color and only need positions.
 	if (UseMaterial)
-		glCallList(CompiledList);
-	else
-		glCallList(CompiledList_NoMaterial);
+	{
+		glEnableClientState(GL_NORMAL_ARRAY);
+		glNormalPointer(GL_FLOAT, sizeof(MeshVertex), reinterpret_cast<const void *>(offsetof(MeshVertex, normal)));
+		if (MyTexture)
+		{
+			glEnableClientState(GL_TEXTURE_COORD_ARRAY);
+			glTexCoordPointer(2, GL_FLOAT, sizeof(MeshVertex), reinterpret_cast<const void *>(offsetof(MeshVertex, uv)));
+		}
+		else
+		{
+			glEnableClientState(GL_COLOR_ARRAY);
+			glColorPointer(3, GL_FLOAT, sizeof(MeshVertex), reinterpret_cast<const void *>(offsetof(MeshVertex, color)));
+		}
+	}
+	glDrawElements(GL_TRIANGLES, MyBuffers->IndexCount, GL_UNSIGNED_INT, nullptr);
+	glPopAttrib();
+	glPopClientAttrib();
 }
 
 void OFFObject::GLdraw_NoOpt(bool UseMaterial)
@@ -404,83 +514,6 @@ void OFFObject::GLdraw_NoOpt(bool UseMaterial)
 			Hgl::End();
 		}
 	}
-}
-
-//BUG this function needs reworking:
-//initialize TriIndexes by using tesselation and use that instead
-//(1 DrawElement call per object)
-void OFFObject::BuildCompiledLists()
-{
-	unsigned int i;
-	glPushClientAttrib(GL_CLIENT_VERTEX_ARRAY_BIT);
-
-	glEnableClientState(GL_VERTEX_ARRAY);
-	glVertexPointer(
-		3,
-		GL_FLOAT,
-		sizeof(OFFObject::Vertex),
-		&(MyOFFVertexes[0].Position)
-	);
-	Hgl::LockArrays(0, MyOFFVertexes.size());
-
-	//Build the CompiledList_NoMaterial for the shadow
-	HGL_NEW_LIST(CompiledList_NoMaterial);
-		glDrawElements(
-			GL_TRIANGLES,           
-			GLsizei(TriIndexes.size()),         
-			GL_UNSIGNED_INT,           
-			(const void*)&TriIndexes[0]
-		);
-	glEndList();
-
-	//Build the CompiledList to be called when the object is drawn
-	if (IsSmooth)
-	{
-		glEnableClientState(GL_NORMAL_ARRAY);
-		glNormalPointer(GL_FLOAT, sizeof(OFFObject::Vertex), &(MyOFFVertexes[0].Normal));
-	}
-	if (MyTexture != 0)
-	{
-		glEnableClientState(GL_TEXTURE_COORD_ARRAY);
-		glTexCoordPointer(2, GL_FLOAT, sizeof(OFFObject::Vertex), &(MyOFFVertexes[0].TexCoord));
-	}
-	HGL_NEW_LIST(CompiledList);
-	if (MyTexture != 0)
-		Hgl::SetColor(Color(.8f,.8f,.8f));
-	Color PreviousColor(-1,-1,-1);
-	if (IsSmooth && AllSameColor)
-	{
-		Hgl::SetColor(MyOFFPolygons[0].MyColor);
-		glDrawElements(
-			GL_TRIANGLES,           
-			GLsizei(TriIndexes.size()),         
-			GL_UNSIGNED_INT,           
-			(const void*)&TriIndexes[0]
-		);
-	}
-	else //les optimized path
-	{
-		for (i=0 ; i<MyOFFPolygons.size() ; i++)
-		{
-			if (!IsSmooth) Hgl::Normal(MyOFFPolygons[i].Normal);
-			if ((MyTexture == 0) && (MyOFFPolygons[i].MyColor!=PreviousColor))
-			{
-				PreviousColor=MyOFFPolygons[i].MyColor;
-				Hgl::SetColor(MyOFFPolygons[i].MyColor);
-			}
-			glDrawElements(
-				GL_POLYGON,           
-				GLsizei(MyOFFPolygons[i].IndexVertexes.size()),         
-				GL_UNSIGNED_INT,           
-				(const void*)&MyOFFPolygons[i].IndexVertexes[0]
-			);
-		}
-	}
-	glEndList();
-
-	Hgl::UnlockArrays();
-
-	glPopClientAttrib();
 }
 
 REAL OFFObject::GetMaxDist()

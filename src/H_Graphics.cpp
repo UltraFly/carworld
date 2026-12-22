@@ -146,20 +146,21 @@ void level(Color &A)
 //CLASS Hgl
 Hgl::Hgl(HWindow *w) :
 	m_window(w),
-	glLockArrays(NULL),
-	glUnlockArrays(NULL),
 	fontOffset(0)
 {
 	MakeCurrent();
-//initialize the function pointers to the glExtentions:
 
-	glLockArrays = (PFNGLLOCKARRAYSEXTPROC) SDL_GL_GetProcAddress("glLockArraysEXT");
-	if (glLockArrays != NULL)
-		cout << "glLockArrays initiated...\n";
-
-	glUnlockArrays = (PFNGLUNLOCKARRAYSEXTPROC) SDL_GL_GetProcAddress("glUnlockArraysEXT");
-	if (glUnlockArrays != NULL)
-		cout << "glUnlockArrays initiated...\n";
+	int major = 0, minor = 0;
+	SDL_sscanf(reinterpret_cast<const char *>(glGetString(GL_VERSION)), "%d.%d", &major, &minor);
+	if (major > 1 || (major == 1 && minor >= 5))
+	{
+		glGenBuffers = reinterpret_cast<PFNGLGENBUFFERSPROC>(SDL_GL_GetProcAddress("glGenBuffers"));
+		glBindBuffer = reinterpret_cast<PFNGLBINDBUFFERPROC>(SDL_GL_GetProcAddress("glBindBuffer"));
+		glBufferData = reinterpret_cast<PFNGLBUFFERDATAPROC>(SDL_GL_GetProcAddress("glBufferData"));
+		glDeleteBuffers = reinterpret_cast<PFNGLDELETEBUFFERSPROC>(SDL_GL_GetProcAddress("glDeleteBuffers"));
+	}
+	if (!HasBufferObjects())
+		cout << "OpenGL mesh buffers unavailable, using immediate mode.\n";
 
 	//get gl extentions string
 	const GLubyte* glExtensions = glGetString(GL_EXTENSIONS);
@@ -175,7 +176,7 @@ Hgl::Hgl(HWindow *w) :
 	Hgl::SetTextureMode(HGL_TEXTURE_MODE_DEFAULT);
 	Hgl::SetFinish(HGL_FINISH_DEFAULT);
 	Hgl::SetVertexArrays(HGL_VERTEX_ARRAYS_DEFAULT);
-	Hgl::SetExtCompiledVertexArrays((glLockArrays!=NULL) && HGL_EXT_COMPILED_VERTEX_ARRAYS_DEFAULT);
+	Hgl::SetExtCompiledVertexArrays(HGL_EXT_COMPILED_VERTEX_ARRAYS_DEFAULT);
 
 	//set gl defaults
 	glLoadIdentity();
@@ -470,10 +471,7 @@ void Hgl::ThrowError()
 
 void Hgl::PurgeError()
 {
-//BUG glGetError() is only defined from OpenGL 1.2 on so we need to test ...
-//#ifdef
-//	while (glGetError() != GL_NO_ERROR);
-//#endif 
+	while (glGetError() != GL_NO_ERROR) {}
 }
 
 ostream &Hgl::PrintDebug(ostream &out)
@@ -499,16 +497,30 @@ ostream &Hgl::PrintDebug(ostream &out)
 	return out;
 }
 
-void Hgl::LockArrays(int first, size_t count)
+bool Hgl::HasBufferObjects()
 {
-	if (curr->gl_ext_compiled_vertex_array)
-		(*curr->glLockArrays)(GLint(first), GLsizei(count));
+	return curr && curr->glGenBuffers && curr->glBindBuffer
+		&& curr->glBufferData && curr->glDeleteBuffers;
 }
 
-void Hgl::UnlockArrays()
+void Hgl::GenBuffers(GLsizei count, GLuint *buffers)
 {
-	if (curr->gl_ext_compiled_vertex_array)
-		(*curr->glUnlockArrays)();
+	curr->glGenBuffers(count, buffers);
+}
+
+void Hgl::BindBuffer(GLenum target, GLuint buffer)
+{
+	curr->glBindBuffer(target, buffer);
+}
+
+void Hgl::BufferData(GLenum target, GLsizeiptr size, const void *data, GLenum usage)
+{
+	curr->glBufferData(target, size, data, usage);
+}
+
+void Hgl::DeleteBuffers(GLsizei count, const GLuint *buffers)
+{
+	curr->glDeleteBuffers(count, buffers);
 }
 
 void Hgl::Enable(Enum variable)
@@ -597,8 +609,7 @@ bool Hgl::GetVertexArrays() {return curr->gl_vertex_arrays;}
 //gl_ext_compiled_vertex_array
 void Hgl::SetExtCompiledVertexArrays(bool value)
 {
-	if (value && (curr->glLockArrays==NULL))
-		throw HException("compiled vertex arrays unavailable");
+	// Retained for compatibility with existing configuration files.
 	curr->gl_ext_compiled_vertex_array = value;
 }
 bool Hgl::GetExtCompiledVertexArrays() {return curr->gl_ext_compiled_vertex_array;}

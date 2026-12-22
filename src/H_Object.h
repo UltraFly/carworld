@@ -8,6 +8,7 @@ using namespace std;
 #include <fstream>
 
 #include <list>
+#include <memory>
 
 #include "H_Graphics.h"
 
@@ -78,10 +79,11 @@ public:
 	bool GetShading();
 	static bool UseOptimizedDraw;
 private:
+	struct MeshBuffers;
+
 	void Allocate(size_t NbVertex, size_t NbPolygons);
 	void Release();
-	//optimized GLdraw using vertex arrays and lists
-	void BuildCompiledLists();
+	bool BuildBuffers();
 	void GLdraw(bool UseMaterial = true);
 	//unoptimized using glVertex
 	void GLdraw_NoOpt(bool UseMaterial = true);
@@ -89,16 +91,10 @@ private:
 private:
 //variables
 	bool IsSmooth;
-//all polygons are the same color
-	bool AllSameColor;
-	Texture *MyTexture;
-	int CompiledList;
-	int CompiledList_NoMaterial;
+	shared_ptr<Texture> MyTexture;
+	shared_ptr<MeshBuffers> MyBuffers;
 	vector<Vertex> MyOFFVertexes;
 	vector<Polygon> MyOFFPolygons;
-//TriIndexes is an array of indexes which represent the polygons
-//as triangles
-	vector<unsigned int> TriIndexes;
 
 	friend class Buffer;
 	friend istream &operator >> (istream &in, OFFObject::Vertex &AVertex);
