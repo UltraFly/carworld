@@ -22,7 +22,7 @@ CWBackground::~CWBackground()
 {}
 void CWBackground::draw_init()
 {
-	m_OFFObject.readfile("data/Landscape/Background.off");
+	m_OFFObject.readfile((m_CarWorld->m_Landscape->directory + "/Background.off").c_str());
 	//m_OFFObject.Center();
 	m_OFFObject.Scale(Point3D(50.f,50.f,50.f));
 }
@@ -45,7 +45,7 @@ void CWBackground::draw()
 }
 
 //CLASS CWLandscape
-CWLandscape::CWLandscape(const char *file_name)
+CWLandscape::CWLandscape(const char *file_name) : directory(PathOf(file_name))
 {
 	try
 	{
@@ -57,13 +57,14 @@ CWLandscape::CWLandscape(const char *file_name)
 		OpenDataFile(infile,file_name);
 
 		unsigned int NbWorldBlocks;
-		infile >> NbWorldBlocks;
+		if (!(infile >> NbWorldBlocks) || NbWorldBlocks == 0)
+			throw HException("expected a landscape block count");
 		ReadTextLine(infile, BlockName);
 		for (unsigned int i=0 ; i<NbWorldBlocks ; i++)
 		{
-			ReadTextLine(infile, BlockName);
-			string ThisPath = PathOf(file_name);
-			string BlockFile = ThisPath+'/'+BlockName;
+			if (!ReadTextLine(infile, BlockName) || BlockName.empty())
+				throw HException("missing landscape block name");
+			string BlockFile = directory+'/'+BlockName;
 			MyWorldBlocks.push_back(WorldBlock());
 			MyWorldBlocks.back().ReadFile(BlockFile.c_str());
 			MyWorldBlocks.back().Place(CurrentRef);
@@ -86,7 +87,7 @@ CWLandscape::~CWLandscape()
 void CWLandscape::draw_init()
 {
 	for(list<WorldBlock>::iterator I=MyWorldBlocks.begin() ; I!=MyWorldBlocks.end() ; I++)
-		(*I).InitOffObject();
+		(*I).InitOffObject(directory + "/CWRoad.png");
 }
 
 void CWLandscape::draw()

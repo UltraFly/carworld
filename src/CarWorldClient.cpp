@@ -108,7 +108,7 @@ private:
 };
 
 //CLASS CarWorldClient
-CarWorldClient::CarWorldClient(bool full_screen) :
+CarWorldClient::CarWorldClient(bool full_screen, const string &vehicle, const string &landscape) :
 	HglApplication(640, 480, full_screen),
 	m_Hgl(NULL),
 	IsPromptMode(false),
@@ -122,13 +122,14 @@ CarWorldClient::CarWorldClient(bool full_screen) :
 	ID(-1),
 #endif
 	m_Vehicle(NULL),
+	m_VehicleFile(vehicle),
 	m_CarWorld(NULL)
 {
 //switch cout to display in the on screen prompt + log
 	cout.rdbuf(&hbuf);
 	cout << "starting " << name() << " ...\n\n";
-	m_CarWorld = new CarWorld(TimeRefreshRate(),DEFAULT_LANDSCAPE);
-	m_Vehicle = new CWVehicle(DEFAULT_VEHICLE);
+	m_CarWorld = new CarWorld(TimeRefreshRate(),landscape.c_str());
+	m_Vehicle = new CWVehicle(m_VehicleFile.c_str());
 	m_CarWorld->add(m_Vehicle);
 
 	draw_init();
@@ -423,7 +424,7 @@ void CarWorldClient::join(const char *host, Uint16 port)
 		int new_id = confirm.ClientNumbers[i];
 		if (new_id != ID)
 		{
-			m_Opponents[new_id] = new CWVehicle(DEFAULT_VEHICLE);
+			m_Opponents[new_id] = new CWVehicle(m_VehicleFile.c_str());
 			m_CarWorld->add(m_Opponents[new_id]);
 			m_Opponents[new_id]->draw_init();
 		}
@@ -560,7 +561,7 @@ bool CarWorldClient::ReceiveState()
 			if (I==m_Opponents.end()) //the client is not in the list yet
 			{
 			//add the new vehicle
-				m_Opponents[new_id] = new CWVehicle(DEFAULT_VEHICLE);
+				m_Opponents[new_id] = new CWVehicle(m_VehicleFile.c_str());
 				m_CarWorld->add(m_Opponents[new_id]);
 				m_Opponents[new_id]->draw_init();
 			}

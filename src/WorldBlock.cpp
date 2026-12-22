@@ -284,7 +284,7 @@ void WorldBlock::Place(Ref &ARef)
 
 	InitTriangles();
 }
-void WorldBlock::InitOffObject()
+void WorldBlock::InitOffObject(const string &roadTexture)
 {
 	OFFObject::Buffer tmp;
 
@@ -294,7 +294,7 @@ void WorldBlock::InitOffObject()
 	for (vector<MyTriangle>::iterator I = Triangles.begin() ; I!=Triangles.end() ; I++)
 		tmp.AddPolygon((*I).toOFFPolygon());
 
-	tmp.SetTexture("data/Landscape/CWRoad.png");
+	tmp.SetTexture(roadTexture.c_str());
 
 	tmp.ReturnOffObject(MyOffObject);
 	MyOffObject.SetShading(false);

@@ -61,6 +61,7 @@ public:
 	Contact GetContact(const FixedVector &AVector);
 	Contact GetContact(const Point3D &APoint);
 //private:
+	const string directory;
 	list<WorldBlock> MyWorldBlocks;
 };
 

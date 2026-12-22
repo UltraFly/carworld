@@ -6,8 +6,9 @@
 
 #include <cstring>
 
-CarWorldServer::CarWorldServer(Uint16 port) :
-	m_CarWorld(new CarWorld(TimeRefreshRate(),DEFAULT_LANDSCAPE)),
+CarWorldServer::CarWorldServer(Uint16 port, const string &vehicle, const string &landscape) :
+	m_VehicleFile(vehicle),
+	m_CarWorld(new CarWorld(TimeRefreshRate(),landscape.c_str())),
 	m_Socket(NULL),
 	m_Port(port)
 {
@@ -17,7 +18,7 @@ CarWorldServer::CarWorldServer(Uint16 port) :
 		m_CarWorld = NULL;
 		throw HException(string("could not create server socket: ")+SDL_GetError());
 	}
-	cout << "server listening on UDP port " << port << ".\n";
+	cout << "server listening on UDP port " << port << "." << endl;
 }
 
 CarWorldServer::~CarWorldServer()
@@ -91,7 +92,7 @@ bool CarWorldServer::AddClient(
 		return false;
 
 	ClientConnection connection = {};
-	connection.vehicle = new CWVehicle(DEFAULT_VEHICLE);
+	connection.vehicle = new CWVehicle(m_VehicleFile.c_str());
 	connection.address = NET_RefAddress(address);
 	connection.port = port;
 	m_Clients[id] = connection;

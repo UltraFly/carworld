@@ -13,6 +13,7 @@
 
 #include <ctype.h>
 #include <cstdlib>
+#include <filesystem>
 #include <iostream>
 #include <map>
 
@@ -201,11 +202,59 @@ const char* ConfigurationFileName()
 	return "carworld.cfg";
 }
 
-int find(int argc, char **argv, const char *v)
+namespace {
+struct LaunchOptions
 {
-	int i=0;
-	while (i<argc && strcmp(argv[i],v)) i++;
-	return i;
+	string vehicle = DEFAULT_VEHICLE;
+	string landscape = DEFAULT_LANDSCAPE;
+	bool fullScreen = false;
+	bool server = false;
+#if CARWORLD_ENABLE_NETWORKING
+	Uint16 port = DEFAULT_PORT;
+#endif
+};
+
+LaunchOptions parseOptions(int argc, char **argv)
+{
+	LaunchOptions options;
+	for (int i = 1; i < argc; ++i)
+	{
+		const string arg = argv[i];
+		if (arg == "-f")
+			options.fullScreen = true;
+		else if (arg == "--vehicle" || arg == "--landscape")
+		{
+			if (i + 1 == argc || !argv[i+1][0] || argv[i+1][0] == '-')
+				throw HException(arg + " requires a file path.");
+			const string value = argv[++i];
+			std::error_code error;
+			auto path = std::filesystem::absolute(value, error);
+			if (error || !std::filesystem::is_regular_file(path, error) || !ifstream(path))
+				throw HException(arg + ": cannot read file \"" + value + "\".");
+			if (arg == "--vehicle")
+				options.vehicle = path.string();
+			else
+				options.landscape = path.string();
+		}
+#if CARWORLD_ENABLE_NETWORKING
+		else if (arg == "-server")
+		{
+			options.server = true;
+			if (i + 1 == argc || argv[i+1][0] == '-')
+				continue;
+			char *end = nullptr;
+			const char *value = argv[++i];
+			long port = strtol(value, &end, 10);
+			if (end == value || *end != '\0' || port < 1 || port > 65535)
+				throw HException("server port must be an integer from 1 to 65535.");
+			options.port = static_cast<Uint16>(port);
+		}
+#endif
+		else
+			throw HException("Unknown argument: " + arg);
+	}
+	return options;
+}
 }
 
 extern ofstream herr;
@@ -222,24 +271,9 @@ int main(int argc, char *argv[])
 #endif
 	try
 	{
-#if CARWORLD_ENABLE_NETWORKING
-		int server_argument = find(argc,argv,"-server");
-		bool server_mode = server_argument!=argc;
-		Uint16 server_port = DEFAULT_PORT;
-		if (server_mode && server_argument+1<argc)
-		{
-			char *end = NULL;
-			long port = strtol(argv[server_argument+1], &end, 10);
-			if (end==argv[server_argument+1] || *end!='\0' ||
-				port<1 || port>65535)
-				throw HException("server port must be an integer from 1 to 65535.");
-			server_port = static_cast<Uint16>(port);
-		}
-#else
-		bool server_mode = false;
-#endif
+		const LaunchOptions options = parseOptions(argc, argv);
 
-		SDL_InitFlags subsystems = server_mode
+		SDL_InitFlags subsystems = options.server
 			? 0
 			: SDL_INIT_VIDEO | SDL_INIT_JOYSTICK | SDL_INIT_HAPTIC;
 		if (!SDL_Init(subsystems))
@@ -273,13 +307,12 @@ int main(int argc, char *argv[])
 		}
 
 #if CARWORLD_ENABLE_NETWORKING
-		if (server_mode)
-			app = new CarWorldServer(server_port);
+		if (options.server)
+			app = new CarWorldServer(options.port, options.vehicle, options.landscape);
 		else
 #endif
 		{
-			bool full_screen = find(argc,argv,"-f")!=argc;
-			graphical_app = new CarWorldClient(full_screen);
+			graphical_app = new CarWorldClient(options.fullScreen, options.vehicle, options.landscape);
 			app = graphical_app;
 		}
 

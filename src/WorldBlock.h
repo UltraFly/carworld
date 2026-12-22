@@ -60,7 +60,7 @@ public:
 
 	Contact GetValueAt(const Point2D &point);
 	void Place(Ref &ARef);
-	void InitOffObject();
+	void InitOffObject(const string &roadTexture);
 	Contact GetContact(const Point3D &APoint3D);
 	Contact GetContact(const FixedVector &WheelRay);
 	//the draw for GL

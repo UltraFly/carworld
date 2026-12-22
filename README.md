@@ -83,8 +83,27 @@ packages remain available from
 
 ## Running
 
-CarWorld expects to be started from the root of its distribution so it can find
-the files under `data/`.
+Start CarWorld from the distribution root to use the original vehicle and
+landscape under `data/`. Use `-f` for fullscreen.
+
+### Select a vehicle or landscape
+
+Pass either or both file paths at startup, in any order. Paths can be absolute
+or relative to the working directory. Quote paths containing spaces.
+
+```sh
+./build/carworld --vehicle data/Vehicles/82porsch.vhc
+./build/carworld -f --landscape data/Landscape/landscape2.txt
+./build/carworld --vehicle data/Vehicles/82porsch.vhc --landscape data/Landscape/landscape2.txt
+```
+
+- `--vehicle` defaults to `data/Vehicles/truck.vhc`. Body and wheel paths
+  are relative to the vehicle file. The legacy `data/Vehicles/` prefix refers
+  to that same directory.
+- `--landscape` defaults to `data/Landscape/landscape.txt`. The landscape
+  directory supplies the course blocks, `CWRoad.png` and `Background.off`.
+- OFF2 textures remain relative to their model files. Restart the game to
+  change either selection.
 
 Historical controls:
 
@@ -124,6 +143,12 @@ join <server-name> [port]
 
 Networking retains the historical native-structure protocol, so peers should
 use the same CarWorld build and CPU architecture.
+
+The server accepts the same vehicle and landscape arguments. Each client
+and server uses its own selection for all players, including opponents.
+**Known limitation:** the game does not synchronize or check these choices.
+Use matching vehicles and landscapes on all machines to avoid differences
+in physics and scenery.
 
 ## Documentation
 

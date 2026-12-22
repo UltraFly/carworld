@@ -24,26 +24,8 @@ const char *HException::what() const throw()
 
 string PathOf(const string &AString)
 {
-	/*string tmp(AString);
-	string::reverse_iterator I;
-	for (I = tmp.rbegin() ; (I!=tmp.rend() && ((*I) != '\\') && ((*I) != '/')) ; I++);
-	tmp.erase(&(*I),&(*tmp.end()));
-	//cout << "PathOf \"" << AString << "\" is \"" << tmp << "\"\n";
-	return tmp;*/
-	
-	int i;
-	char tmp[FILENAME_MAX];
-	//strcpy_s(tmp, ARRAY_SIZE(tmp), AString.c_str());
-	strcpy(tmp, AString.c_str());
-	for (i=int(AString.size())-1 ; i>=0 && AString[i]!='\\' && AString[i]!='/' ; i--);
-	/*if (i<0)
-		tmp = AString;
-	else
-		tmp = &AString[i];*/
-	tmp[i] = 0;
-
-	//cout << "PathOf \"" << AString << "\" is \"" << tmp << "\"\n";
-	return tmp;
+	const auto separator = AString.find_last_of("/\\");
+	return separator == string::npos ? "." : AString.substr(0, separator);
 }
 
 /*string TitleOf(const string &AString)

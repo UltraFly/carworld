@@ -21,7 +21,7 @@ using namespace std;
 class CarWorldClient : public HglApplication
 {
 public:
-	CarWorldClient(bool full_screen);
+	CarWorldClient(bool full_screen, const string &vehicle, const string &landscape);
 	virtual ~CarWorldClient();
 //overrided inherited methods
 	const char* name();
@@ -86,6 +86,7 @@ private:
 #endif
 //CarWorld
 	CWVehicle *m_Vehicle;
+	const string m_VehicleFile;
 	CarWorld *m_CarWorld;
 };
 

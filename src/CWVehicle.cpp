@@ -6,6 +6,7 @@
 #include "H_Variable.h"
 #include "H_XML.h"
 #include <algorithm>
+#include <filesystem>
 
 //CLASS CWCommand
 CWCommand::CWCommand() : GasBrake(0), Steer(0), SteerFeedBack(0), HandBrake(false)
@@ -179,9 +180,6 @@ void Wheel::draw()
 //CLASS CWVehicle:
 CWVehicle::CWVehicle(const char *name)
 {
-	MyDriveTrain = DriveTrain(RedLine, MaxTorque);
-	MyRef = InertRef(Mass, MassDistrib);
-
 	load(name);
 }
 
@@ -221,6 +219,18 @@ void CWVehicle::load(const char *name)
 	DescribeWheel["SteerFactor"] =			new HVar<REAL>("SteerFactor",&(W.SteerFactor));
 	DescribeWheel["LockUp"] =				new HVar<bool>("LockUp",&(W.LockUp));
 
+	// Legacy VHC files use data/Vehicles/ even when the whole vehicle is relocated.
+	const auto directory = std::filesystem::path(name).parent_path();
+	auto resolveModel = [&](string file) {
+		if (file.empty())
+			throw HException(string("Missing ModelFile in ") + name);
+		std::replace(file.begin(), file.end(), '\\', '/');
+		const string prefix = "data/Vehicles/";
+		if (file.compare(0, prefix.size(), prefix) == 0)
+			file.erase(0, prefix.size());
+		return (directory / file).string();
+	};
+
 	XmlTag tag;
 	do
 	{
@@ -228,18 +238,20 @@ void CWVehicle::load(const char *name)
 		switch (tag.get_type())
 		{
 		case XmlTag::broken:
-			throw HException("parse error in vehicle file");
+			throw HException(string("Parse error in vehicle file: ") + name);
 		case XmlTag::opening:
 			{
 				if (tag.name() == "CWVehicle")
 				{
 					tag.write_to(DescribeVhc);
+					ModelFile = resolveModel(ModelFile);
 					Weight = Mass*EARTH_GRAVITY;
 				}
 				if (tag.name() == "CWWheel")
 				{
 					W = Wheel();
 					tag.write_to(DescribeWheel);
+					W.ModelFile = resolveModel(W.ModelFile);
 					Wheels.push_back(W);
 				}
 			}
@@ -252,6 +264,9 @@ void CWVehicle::load(const char *name)
 		delete (*I).second;
 	for (I = DescribeWheel.begin() ; I!=DescribeWheel.end() ; I++)
 		delete (*I).second;
+
+	if (ModelFile.empty() || Wheels.empty())
+		throw HException(string("Missing body or wheels in vehicle file: ") + name);
 
 	MyDriveTrain = DriveTrain(RedLine, MaxTorque);
 	MyRef = InertRef(Mass, MassDistrib);

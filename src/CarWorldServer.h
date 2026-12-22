@@ -10,7 +10,7 @@
 class CarWorldServer : public HApplication
 {
 public:
-	CarWorldServer(Uint16 port);
+	CarWorldServer(Uint16 port, const string &vehicle, const string &landscape);
 	virtual ~CarWorldServer();
 //overrided inherited methods
 	const char *name();
@@ -48,6 +48,7 @@ private:
 	bool ReopenSocket();
 	bool SendPacket(int id, const void *data, int size);
 
+	const string m_VehicleFile;
 	CarWorld *m_CarWorld;
 	map<int,ClientConnection> m_Clients;
 	NET_DatagramSocket *m_Socket;
