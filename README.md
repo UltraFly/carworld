@@ -105,6 +105,11 @@ or relative to the working directory. Quote paths containing spaces.
 - OFF2 textures remain relative to their model files. Restart the game to
   change either selection.
 
+The additional vehicles are `bmw.vhc`, `ferrari.vhc`, `kafka.vhc`,
+`murasama.vhc` and `rangerover.vhc`. See [vehicle credits and license
+notes](data/Vehicles/CREDITS.md) before redistributing builds. The BMW
+model is for noncommercial use only.
+
 Historical controls:
 
 | Control | Action |

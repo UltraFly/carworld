@@ -1,0 +1,15 @@
+<CWVehicle ModelFile="data/Vehicles/kafka.off" ModelPos="0 0 -0.455879" ModelScale="1 1 1"
+ InitPos="0 0 0.774279" Mass="1120" MassDistrib="1657.6" RedLine="8000" MaxTorque="100" Friction="0.61">
+ <CWWheel ModelFile="data/Vehicles/kafka-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="-0.79 1.26 -0.534279" SpringStiffness="35000" MaxTravel="-0.46" MaxLoad="5600" WheelRadius="0.34" DamperCompression="2500" DamperRebound="2875" Grip="1.18" AccelFactor="2440" BrakeFactor="4250" SteerFactor="0.46" LockUp="0">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/kafka-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="0.79 1.26 -0.534279" SpringStiffness="35000" MaxTravel="-0.46" MaxLoad="5600" WheelRadius="0.34" DamperCompression="2500" DamperRebound="2875" Grip="1.18" AccelFactor="2440" BrakeFactor="4250" SteerFactor="0.46" LockUp="0">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/kafka-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="-0.79 -1.26 -0.534279" SpringStiffness="35000" MaxTravel="-0.46" MaxLoad="5600" WheelRadius="0.34" DamperCompression="2500" DamperRebound="2875" Grip="1.18" AccelFactor="2440" BrakeFactor="4250" SteerFactor="0" LockUp="1">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/kafka-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="0.79 -1.26 -0.534279" SpringStiffness="35000" MaxTravel="-0.46" MaxLoad="5600" WheelRadius="0.34" DamperCompression="2500" DamperRebound="2875" Grip="1.18" AccelFactor="2440" BrakeFactor="4250" SteerFactor="0" LockUp="1">
+ </CWWheel>
+</CWVehicle>

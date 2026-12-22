@@ -1,0 +1,15 @@
+<CWVehicle ModelFile="data/Vehicles/rangerover.off" ModelPos="0 0 -0.711771" ModelScale="1 1 1"
+ InitPos="0 0 1.06045" Mass="1730" MassDistrib="2560.4" RedLine="8000" MaxTorque="100" Friction="0.61">
+ <CWWheel ModelFile="data/Vehicles/rangerover-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="-0.89 1.425 -0.820451" SpringStiffness="39000" MaxTravel="-0.63" MaxLoad="8650" WheelRadius="0.45" DamperCompression="3200" DamperRebound="3680" Grip="1.08" AccelFactor="2750" BrakeFactor="4600" SteerFactor="0.51" LockUp="0">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/rangerover-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="0.89 1.425 -0.820451" SpringStiffness="39000" MaxTravel="-0.63" MaxLoad="8650" WheelRadius="0.45" DamperCompression="3200" DamperRebound="3680" Grip="1.08" AccelFactor="2750" BrakeFactor="4600" SteerFactor="0.51" LockUp="0">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/rangerover-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="-0.89 -1.425 -0.820451" SpringStiffness="39000" MaxTravel="-0.63" MaxLoad="8650" WheelRadius="0.45" DamperCompression="3200" DamperRebound="3680" Grip="1.08" AccelFactor="2750" BrakeFactor="4600" SteerFactor="0" LockUp="1">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/rangerover-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="0.89 -1.425 -0.820451" SpringStiffness="39000" MaxTravel="-0.63" MaxLoad="8650" WheelRadius="0.45" DamperCompression="3200" DamperRebound="3680" Grip="1.08" AccelFactor="2750" BrakeFactor="4600" SteerFactor="0" LockUp="1">
+ </CWWheel>
+</CWVehicle>

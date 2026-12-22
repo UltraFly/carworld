@@ -1,0 +1,15 @@
+<CWVehicle ModelFile="data/Vehicles/bmw.off" ModelPos="0 0 -0.56641" ModelScale="1 1 1"
+ InitPos="0 0 0.891152" Mass="1470" MassDistrib="2175.6" RedLine="8000" MaxTorque="100" Friction="0.61">
+ <CWWheel ModelFile="data/Vehicles/bmw-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="-0.82 1.455 -0.651152" SpringStiffness="42500" MaxTravel="-0.41" MaxLoad="7350" WheelRadius="0.35" DamperCompression="2850" DamperRebound="3277.5" Grip="1.21" AccelFactor="2710" BrakeFactor="4900" SteerFactor="0.4" LockUp="0">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/bmw-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="0.82 1.455 -0.651152" SpringStiffness="42500" MaxTravel="-0.41" MaxLoad="7350" WheelRadius="0.35" DamperCompression="2850" DamperRebound="3277.5" Grip="1.21" AccelFactor="2710" BrakeFactor="4900" SteerFactor="0.4" LockUp="0">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/bmw-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="-0.82 -1.455 -0.651152" SpringStiffness="42500" MaxTravel="-0.41" MaxLoad="7350" WheelRadius="0.35" DamperCompression="2850" DamperRebound="3277.5" Grip="1.21" AccelFactor="2710" BrakeFactor="4900" SteerFactor="0" LockUp="1">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/bmw-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="0.82 -1.455 -0.651152" SpringStiffness="42500" MaxTravel="-0.41" MaxLoad="7350" WheelRadius="0.35" DamperCompression="2850" DamperRebound="3277.5" Grip="1.21" AccelFactor="2710" BrakeFactor="4900" SteerFactor="0" LockUp="1">
+ </CWWheel>
+</CWVehicle>

@@ -1,0 +1,15 @@
+<CWVehicle ModelFile="data/Vehicles/murasama.off" ModelPos="0 0 -0.523219" ModelScale="1 1 1"
+ InitPos="0 0 0.816371" Mass="1280" MassDistrib="1894.4" RedLine="8000" MaxTorque="100" Friction="0.61">
+ <CWWheel ModelFile="data/Vehicles/murasama-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="-0.865 1.365 -0.576371" SpringStiffness="59000" MaxTravel="-0.29" MaxLoad="6400" WheelRadius="0.34" DamperCompression="3450" DamperRebound="3967.5" Grip="1.46" AccelFactor="3510" BrakeFactor="5800" SteerFactor="0.35" LockUp="0">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/murasama-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="0.865 1.365 -0.576371" SpringStiffness="59000" MaxTravel="-0.29" MaxLoad="6400" WheelRadius="0.34" DamperCompression="3450" DamperRebound="3967.5" Grip="1.46" AccelFactor="3510" BrakeFactor="5800" SteerFactor="0.35" LockUp="0">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/murasama-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="-0.865 -1.365 -0.576371" SpringStiffness="59000" MaxTravel="-0.29" MaxLoad="6400" WheelRadius="0.34" DamperCompression="3450" DamperRebound="3967.5" Grip="1.46" AccelFactor="3510" BrakeFactor="5800" SteerFactor="0" LockUp="1">
+ </CWWheel>
+ <CWWheel ModelFile="data/Vehicles/murasama-wheel.off" ModelPos="0 0 0" ModelScale="1 1 1"
+ RelPos="0.865 -1.365 -0.576371" SpringStiffness="59000" MaxTravel="-0.29" MaxLoad="6400" WheelRadius="0.34" DamperCompression="3450" DamperRebound="3967.5" Grip="1.46" AccelFactor="3510" BrakeFactor="5800" SteerFactor="0" LockUp="1">
+ </CWWheel>
+</CWVehicle>
