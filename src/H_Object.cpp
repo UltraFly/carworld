@@ -10,7 +10,7 @@
 #include "H_Object.h"
 #include "H_Standard.h"
 
-bool OFFObject::UseOptimizedDraw = false;
+bool OFFObject::UseOptimizedDraw = true;
 
 const Color OFFObject::Polygon::DefaultColor = Grey;
 
