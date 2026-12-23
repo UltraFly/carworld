@@ -23,8 +23,8 @@ Build [Studio](README.md) and click **World editor**, or open the example direct
 
 ```sh
 QT_QPA_PLATFORM=offscreen build/studio/studio --map-export pack/Valdora.cwmap /tmp/new-valdora
-build/carworld --vehicle data/Vehicles/ferrari.vhc --landscape pack/terrain/valdora/landscape.txt
-python3 editor/verify-world.py
+build/carworld --vehicle data/Vehicles/ferrari.vhc --landscape data/Landscape/valdora/landscape.txt
+python3 editor/verify-world.py data/Landscape/valdora
 editor/check-map.sh
 RENDER=1 editor/check-map.sh 80 125 200 4000
 ```

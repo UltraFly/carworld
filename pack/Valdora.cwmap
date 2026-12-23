@@ -1,0 +1,4424 @@
+{
+  "base": 0,
+  "brushes": [
+    [
+      [
+        72,
+        -28
+      ],
+      46,
+      0,
+      3,
+      2
+    ],
+    [
+      [
+        -115,
+        97
+      ],
+      34,
+      0,
+      3,
+      2
+    ],
+    [
+      [
+        -85,
+        -19
+      ],
+      25,
+      0,
+      3,
+      1
+    ]
+  ],
+  "cwmap": 1,
+  "heading": 0,
+  "heightmap": "",
+  "models": [],
+  "placements": [
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 4,
+      "offset": 0,
+      "path": [
+        [
+          -27,
+          13
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 5,
+      "offset": 0,
+      "path": [
+        [
+          -27,
+          8
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 5,
+      "offset": 0,
+      "path": [
+        [
+          -27,
+          18
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 90,
+      "density": 1,
+      "mode": 0,
+      "model": 3,
+      "offset": 0,
+      "path": [
+        [
+          -48,
+          13
+        ]
+      ],
+      "scale": 0.7799999713897705,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 6,
+      "offset": 0,
+      "path": [
+        [
+          -9,
+          17
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": -10,
+      "density": 1,
+      "mode": 0,
+      "model": 15,
+      "offset": 0,
+      "path": [
+        [
+          -36,
+          25
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 7,
+      "offset": 0,
+      "path": [
+        [
+          8,
+          -60
+        ],
+        [
+          8,
+          85
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 25,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 8,
+      "offset": 0,
+      "path": [
+        [
+          -51,
+          -16
+        ],
+        [
+          -10,
+          -16
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 11,
+      "offset": 0,
+      "path": [
+        [
+          -61,
+          -5
+        ],
+        [
+          -61,
+          35
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 2,
+      "offset": 0,
+      "path": [
+        [
+          276,
+          373
+        ]
+      ],
+      "scale": 1.2999999523162842,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 16,
+      "offset": 0,
+      "path": [
+        [
+          720,
+          180
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          225,
+          292
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          225,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          225,
+          397
+        ]
+      ],
+      "scale": 0.8999999761581421,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          257,
+          295
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          257,
+          397
+        ]
+      ],
+      "scale": 0.8999999761581421,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          289,
+          295
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          289,
+          397
+        ]
+      ],
+      "scale": 0.8999999761581421,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          321,
+          295
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          326,
+          397
+        ]
+      ],
+      "scale": 0.8999999761581421,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          353,
+          295
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          353,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          353,
+          397
+        ]
+      ],
+      "scale": 0.8999999761581421,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          385,
+          295
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          385,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          385,
+          397
+        ]
+      ],
+      "scale": 0.8999999761581421,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          417,
+          295
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          417,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          417,
+          397
+        ]
+      ],
+      "scale": 0.8999999761581421,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          449,
+          295
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          449,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          449,
+          397
+        ]
+      ],
+      "scale": 0.8999999761581421,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 3,
+      "offset": 0,
+      "path": [
+        [
+          570,
+          145
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": -20,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          345,
+          205
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 3,
+      "offset": 0,
+      "path": [
+        [
+          604,
+          145
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": -20,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          372,
+          217
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 3,
+      "offset": 0,
+      "path": [
+        [
+          638,
+          145
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": -20,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          399,
+          229
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 3,
+      "offset": 0,
+      "path": [
+        [
+          672,
+          145
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": -20,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          426,
+          241
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 180,
+      "density": 1,
+      "mode": 0,
+      "model": 3,
+      "offset": 0,
+      "path": [
+        [
+          706,
+          145
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": -20,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          453,
+          253
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          -540,
+          -250
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 17,
+      "offset": 0,
+      "path": [
+        [
+          -530,
+          -242
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          -380,
+          -250
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 17,
+      "offset": 0,
+      "path": [
+        [
+          -370,
+          -242
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          -135,
+          -250
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 17,
+      "offset": 0,
+      "path": [
+        [
+          -125,
+          -242
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          120,
+          -250
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 17,
+      "offset": 0,
+      "path": [
+        [
+          130,
+          -242
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          255,
+          -250
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 17,
+      "offset": 0,
+      "path": [
+        [
+          265,
+          -242
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 7,
+      "offset": 0,
+      "path": [
+        [
+          193,
+          319
+        ],
+        [
+          290,
+          327
+        ],
+        [
+          464,
+          327
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 24,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 11,
+      "offset": 0,
+      "path": [
+        [
+          215,
+          375
+        ],
+        [
+          240,
+          375
+        ],
+        [
+          251,
+          375
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 14,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 9,
+      "offset": 0,
+      "path": [
+        [
+          -155,
+          116
+        ],
+        [
+          -64,
+          116
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 9,
+      "offset": 0,
+      "path": [
+        [
+          65,
+          104
+        ],
+        [
+          154,
+          104
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 18,
+      "offset": 0,
+      "path": [
+        [
+          -804,
+          156
+        ],
+        [
+          -701,
+          131
+        ],
+        [
+          -620,
+          110
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -90,
+      "density": 1,
+      "mode": 0,
+      "model": 10,
+      "offset": 0,
+      "path": [
+        [
+          -895,
+          98
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": -90,
+      "density": 1,
+      "mode": 0,
+      "model": 10,
+      "offset": 0,
+      "path": [
+        [
+          -892,
+          107
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": -90,
+      "density": 1,
+      "mode": 0,
+      "model": 10,
+      "offset": 0,
+      "path": [
+        [
+          -889,
+          116
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": -90,
+      "density": 1,
+      "mode": 0,
+      "model": 10,
+      "offset": 0,
+      "path": [
+        [
+          -886,
+          125
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 14,
+      "offset": 0,
+      "path": [
+        [
+          -945,
+          -930
+        ],
+        [
+          -754,
+          -890
+        ],
+        [
+          -770,
+          -725
+        ],
+        [
+          -955,
+          -690
+        ]
+      ],
+      "scale": 1,
+      "seed": 48,
+      "slope": 0.6000000238418579,
+      "spacing": 29,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -618,
+          -930
+        ],
+        [
+          -427,
+          -890
+        ],
+        [
+          -443,
+          -725
+        ],
+        [
+          -628,
+          -690
+        ]
+      ],
+      "scale": 1,
+      "seed": 49,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -291,
+          -930
+        ],
+        [
+          -100,
+          -890
+        ],
+        [
+          -116,
+          -725
+        ],
+        [
+          -301,
+          -690
+        ]
+      ],
+      "scale": 1,
+      "seed": 50,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          36,
+          -930
+        ],
+        [
+          227,
+          -890
+        ],
+        [
+          211,
+          -725
+        ],
+        [
+          26,
+          -690
+        ]
+      ],
+      "scale": 1,
+      "seed": 51,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 14,
+      "offset": 0,
+      "path": [
+        [
+          363,
+          -930
+        ],
+        [
+          554,
+          -890
+        ],
+        [
+          538,
+          -725
+        ],
+        [
+          353,
+          -690
+        ]
+      ],
+      "scale": 1,
+      "seed": 52,
+      "slope": 0.6000000238418579,
+      "spacing": 29,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          690,
+          -930
+        ],
+        [
+          881,
+          -890
+        ],
+        [
+          865,
+          -725
+        ],
+        [
+          680,
+          -690
+        ]
+      ],
+      "scale": 1,
+      "seed": 53,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          -945,
+          -415
+        ],
+        [
+          -754,
+          -375
+        ],
+        [
+          -770,
+          -210
+        ],
+        [
+          -955,
+          -175
+        ]
+      ],
+      "scale": 1,
+      "seed": 54,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -618,
+          -415
+        ],
+        [
+          -427,
+          -375
+        ],
+        [
+          -443,
+          -210
+        ],
+        [
+          -628,
+          -175
+        ]
+      ],
+      "scale": 1,
+      "seed": 55,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          363,
+          -415
+        ],
+        [
+          554,
+          -375
+        ],
+        [
+          538,
+          -210
+        ],
+        [
+          353,
+          -175
+        ]
+      ],
+      "scale": 1,
+      "seed": 58,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          690,
+          -415
+        ],
+        [
+          881,
+          -375
+        ],
+        [
+          865,
+          -210
+        ],
+        [
+          680,
+          -175
+        ]
+      ],
+      "scale": 1,
+      "seed": 59,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 14,
+      "offset": 0,
+      "path": [
+        [
+          -945,
+          100
+        ],
+        [
+          -754,
+          140
+        ],
+        [
+          -770,
+          305
+        ],
+        [
+          -955,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 60,
+      "slope": 0.6000000238418579,
+      "spacing": 29,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -618,
+          100
+        ],
+        [
+          -427,
+          140
+        ],
+        [
+          -443,
+          305
+        ],
+        [
+          -628,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 61,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -291,
+          100
+        ],
+        [
+          -100,
+          140
+        ],
+        [
+          -116,
+          305
+        ],
+        [
+          -301,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 62,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          36,
+          100
+        ],
+        [
+          227,
+          140
+        ],
+        [
+          211,
+          305
+        ],
+        [
+          26,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 63,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 14,
+      "offset": 0,
+      "path": [
+        [
+          363,
+          100
+        ],
+        [
+          554,
+          140
+        ],
+        [
+          538,
+          305
+        ],
+        [
+          353,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 64,
+      "slope": 0.6000000238418579,
+      "spacing": 29,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          690,
+          100
+        ],
+        [
+          881,
+          140
+        ],
+        [
+          865,
+          305
+        ],
+        [
+          680,
+          340
+        ]
+      ],
+      "scale": 1,
+      "seed": 65,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          -945,
+          615
+        ],
+        [
+          -754,
+          655
+        ],
+        [
+          -770,
+          820
+        ],
+        [
+          -955,
+          855
+        ]
+      ],
+      "scale": 1,
+      "seed": 66,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -618,
+          615
+        ],
+        [
+          -427,
+          655
+        ],
+        [
+          -443,
+          820
+        ],
+        [
+          -628,
+          855
+        ]
+      ],
+      "scale": 1,
+      "seed": 67,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 14,
+      "offset": 0,
+      "path": [
+        [
+          -291,
+          615
+        ],
+        [
+          -100,
+          655
+        ],
+        [
+          -116,
+          820
+        ],
+        [
+          -301,
+          855
+        ]
+      ],
+      "scale": 1,
+      "seed": 68,
+      "slope": 0.6000000238418579,
+      "spacing": 29,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 0.8399999737739563,
+      "mode": 2,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          36,
+          615
+        ],
+        [
+          227,
+          655
+        ],
+        [
+          211,
+          820
+        ],
+        [
+          26,
+          855
+        ]
+      ],
+      "scale": 1,
+      "seed": 69,
+      "slope": 0.6000000238418579,
+      "spacing": 19,
+      "variation": 0.3700000047683716
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          -175,
+          74
+        ],
+        [
+          -73,
+          78
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 22,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 11,
+      "offset": 0,
+      "path": [
+        [
+          81,
+          68
+        ],
+        [
+          112,
+          61
+        ],
+        [
+          145,
+          40
+        ],
+        [
+          181,
+          13
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 12,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 8,
+      "offset": 0,
+      "path": [
+        [
+          -190,
+          35
+        ],
+        [
+          -130,
+          61
+        ],
+        [
+          -75,
+          62
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          20,
+          -190
+        ],
+        [
+          25,
+          -28
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 22,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 0,
+      "model": 2,
+      "offset": 0,
+      "path": [
+        [
+          101,
+          212
+        ]
+      ],
+      "scale": 1.15,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 175,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          32,
+          138
+        ]
+      ],
+      "scale": 1.05,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -5,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          4,
+          213
+        ]
+      ],
+      "scale": 0.91,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 175,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          54,
+          138
+        ]
+      ],
+      "scale": 1.05,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -5,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          54,
+          210
+        ]
+      ],
+      "scale": 0.91,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 175,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          76,
+          138
+        ]
+      ],
+      "scale": 1.05,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -5,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          76,
+          210
+        ]
+      ],
+      "scale": 0.91,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 175,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          101,
+          138
+        ]
+      ],
+      "scale": 1.05,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -5,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          78,
+          229
+        ]
+      ],
+      "scale": 0.91,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 175,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          124,
+          138
+        ]
+      ],
+      "scale": 1.05,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -5,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          124,
+          210
+        ]
+      ],
+      "scale": 0.91,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 175,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          145,
+          138
+        ]
+      ],
+      "scale": 1.05,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -5,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          145,
+          210
+        ]
+      ],
+      "scale": 0.91,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 22,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          50,
+          177
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -20,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          133,
+          178
+        ]
+      ],
+      "scale": 0.85,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 7,
+      "offset": 0,
+      "path": [
+        [
+          26,
+          166
+        ],
+        [
+          67,
+          166
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 18,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 11,
+      "offset": 0,
+      "path": [
+        [
+          84,
+          185
+        ],
+        [
+          93,
+          185
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 4,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 11,
+      "offset": 0,
+      "path": [
+        [
+          110,
+          185
+        ],
+        [
+          122,
+          185
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 4,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 18,
+      "offset": 0,
+      "path": [
+        [
+          29,
+          127
+        ],
+        [
+          148,
+          127
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 9,
+      "offset": 0,
+      "path": [
+        [
+          -154,
+          104
+        ],
+        [
+          -64,
+          104
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 9,
+      "offset": 0,
+      "path": [
+        [
+          65,
+          116
+        ],
+        [
+          154,
+          116
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 8,
+      "offset": 0,
+      "path": [
+        [
+          14,
+          -80
+        ],
+        [
+          15,
+          -14
+        ],
+        [
+          17,
+          13
+        ],
+        [
+          25,
+          32
+        ],
+        [
+          86,
+          35
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          20,
+          -60
+        ],
+        [
+          22,
+          -23
+        ],
+        [
+          26,
+          8
+        ],
+        [
+          33,
+          27
+        ],
+        [
+          91,
+          27
+        ]
+      ],
+      "scale": 0.85,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 17,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 11,
+      "offset": 0,
+      "path": [
+        [
+          -18,
+          -20
+        ],
+        [
+          -45,
+          -20
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 8,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          -72,
+          39
+        ],
+        [
+          -108,
+          30
+        ],
+        [
+          -163,
+          6
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 16,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          -148,
+          143
+        ],
+        [
+          -77,
+          152
+        ],
+        [
+          -31,
+          152
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 18,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 11,
+      "offset": 0,
+      "path": [
+        [
+          31,
+          74
+        ],
+        [
+          88,
+          73
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 11,
+      "variation": 0
+    },
+    {
+      "angle": -15,
+      "density": 1,
+      "mode": 0,
+      "model": 15,
+      "offset": 0,
+      "path": [
+        [
+          -33,
+          0
+        ]
+      ],
+      "scale": 1,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -18,
+      "density": 1,
+      "mode": 0,
+      "model": 1,
+      "offset": 0,
+      "path": [
+        [
+          66,
+          4
+        ]
+      ],
+      "scale": 1.35,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 14,
+      "density": 1,
+      "mode": 0,
+      "model": 0,
+      "offset": 0,
+      "path": [
+        [
+          87,
+          1
+        ]
+      ],
+      "scale": 0.86,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -22,
+      "density": 1,
+      "mode": 0,
+      "model": 17,
+      "offset": 0,
+      "path": [
+        [
+          52,
+          10
+        ]
+      ],
+      "scale": 1.6,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 6,
+      "density": 1,
+      "mode": 0,
+      "model": 17,
+      "offset": 0,
+      "path": [
+        [
+          58,
+          9
+        ]
+      ],
+      "scale": 1.5,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": -30,
+      "density": 1,
+      "mode": 0,
+      "model": 17,
+      "offset": 0,
+      "path": [
+        [
+          52,
+          4
+        ]
+      ],
+      "scale": 1.4,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 5,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          49,
+          -12
+        ],
+        [
+          117,
+          -15
+        ]
+      ],
+      "scale": 0.54,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 11,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          49,
+          -21
+        ],
+        [
+          117,
+          -24
+        ]
+      ],
+      "scale": 0.54,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 11,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          49,
+          -30
+        ],
+        [
+          117,
+          -33
+        ]
+      ],
+      "scale": 0.54,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 11,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          49,
+          -39
+        ],
+        [
+          117,
+          -42
+        ]
+      ],
+      "scale": 0.54,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 11,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          49,
+          -48
+        ],
+        [
+          117,
+          -51
+        ]
+      ],
+      "scale": 0.54,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 11,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 1,
+      "mode": 1,
+      "model": 13,
+      "offset": 0,
+      "path": [
+        [
+          49,
+          -57
+        ],
+        [
+          117,
+          -60
+        ]
+      ],
+      "scale": 0.54,
+      "seed": 1,
+      "slope": 0.6000000238418579,
+      "spacing": 11,
+      "variation": 0
+    },
+    {
+      "angle": 0,
+      "density": 0.78,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -180,
+          -71
+        ],
+        [
+          -97,
+          -56
+        ],
+        [
+          -103,
+          6
+        ],
+        [
+          -183,
+          -14
+        ]
+      ],
+      "scale": 1,
+      "seed": 2072,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0.4
+    },
+    {
+      "angle": 0,
+      "density": 0.78,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -201,
+          161
+        ],
+        [
+          -118,
+          176
+        ],
+        [
+          -124,
+          238
+        ],
+        [
+          -204,
+          218
+        ]
+      ],
+      "scale": 1,
+      "seed": 2051,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0.4
+    },
+    {
+      "angle": 0,
+      "density": 0.78,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          67,
+          219
+        ],
+        [
+          150,
+          234
+        ],
+        [
+          144,
+          296
+        ],
+        [
+          64,
+          276
+        ]
+      ],
+      "scale": 1,
+      "seed": 2319,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0.4
+    },
+    {
+      "angle": 0,
+      "density": 0.78,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -171,
+          240
+        ],
+        [
+          -88,
+          255
+        ],
+        [
+          -94,
+          317
+        ],
+        [
+          -174,
+          297
+        ]
+      ],
+      "scale": 1,
+      "seed": 2081,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0.4
+    },
+    {
+      "angle": 0,
+      "density": 0.78,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          44,
+          327
+        ],
+        [
+          127,
+          342
+        ],
+        [
+          121,
+          404
+        ],
+        [
+          41,
+          384
+        ]
+      ],
+      "scale": 1,
+      "seed": 2296,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0.4
+    },
+    {
+      "angle": 0,
+      "density": 0.78,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -277,
+          -81
+        ],
+        [
+          -194,
+          -66
+        ],
+        [
+          -200,
+          -4
+        ],
+        [
+          -280,
+          -24
+        ]
+      ],
+      "scale": 1,
+      "seed": 1975,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0.4
+    },
+    {
+      "angle": 0,
+      "density": 0.78,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          -416,
+          328
+        ],
+        [
+          -333,
+          343
+        ],
+        [
+          -339,
+          405
+        ],
+        [
+          -419,
+          385
+        ]
+      ],
+      "scale": 1,
+      "seed": 1836,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0.4
+    },
+    {
+      "angle": 0,
+      "density": 0.78,
+      "mode": 2,
+      "model": 12,
+      "offset": 0,
+      "path": [
+        [
+          267,
+          3
+        ],
+        [
+          350,
+          18
+        ],
+        [
+          344,
+          80
+        ],
+        [
+          264,
+          60
+        ]
+      ],
+      "scale": 1,
+      "seed": 2519,
+      "slope": 0.6000000238418579,
+      "spacing": 10,
+      "variation": 0.4
+    }
+  ],
+  "profiles": [
+    {
+      "name": "County",
+      "strips": [
+        [
+          1,
+          -0.029999999329447746,
+          3,
+          5
+        ],
+        [
+          8,
+          0,
+          0,
+          8
+        ],
+        [
+          1,
+          0,
+          -3,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Pass",
+      "strips": [
+        [
+          0.6499999761581421,
+          -0.0325,
+          5,
+          3
+        ],
+        [
+          6,
+          0,
+          0,
+          8
+        ],
+        [
+          0.6499999761581421,
+          0,
+          -5,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "Village",
+      "strips": [
+        [
+          1.7999999523162842,
+          0.11999999731779099,
+          0,
+          9
+        ],
+        [
+          0.30000001192092896,
+          0.11999999731779099,
+          -40,
+          6
+        ],
+        [
+          7,
+          0,
+          0,
+          8
+        ],
+        [
+          0.30000001192092896,
+          0,
+          40,
+          6
+        ],
+        [
+          1.7999999523162842,
+          0.11999999731779099,
+          0,
+          9
+        ]
+      ]
+    },
+    {
+      "name": "Farm lane",
+      "strips": [
+        [
+          0.6000000238418579,
+          0,
+          0,
+          3
+        ],
+        [
+          5,
+          0,
+          0,
+          5
+        ],
+        [
+          0.6000000238418579,
+          0,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "Apron",
+      "strips": [
+        [
+          14,
+          0,
+          0,
+          6
+        ]
+      ]
+    },
+    {
+      "name": "Street",
+      "strips": [
+        [
+          6,
+          0,
+          0,
+          7
+        ]
+      ]
+    }
+  ],
+  "range": 100,
+  "relief": 1,
+  "roads": [
+    {
+      "name": "Via Centrale",
+      "nodes": [
+        [
+          [
+            0,
+            -840
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            0,
+            -440
+          ],
+          0,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            0,
+            -80
+          ],
+          0,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            0,
+            0
+          ],
+          0,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            0,
+            60
+          ],
+          0,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            0,
+            150
+          ],
+          0,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            30,
+            218
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            153,
+            290
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          2
+        ],
+        [
+          [
+            300,
+            320
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          2
+        ],
+        [
+          [
+            470,
+            320
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          2
+        ],
+        [
+          [
+            610,
+            384
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            700,
+            550
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            658,
+            692
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            510,
+            760
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            270,
+            787
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            0,
+            770
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Ponte Alto",
+      "nodes": [
+        [
+          [
+            -876,
+            335
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            -674,
+            265
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            -480,
+            110
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            -280,
+            110
+          ],
+          6,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            -155,
+            110
+          ],
+          9,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            -60,
+            110
+          ],
+          9,
+          true,
+          true,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            60,
+            110
+          ],
+          9,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            155,
+            110
+          ],
+          9,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            300,
+            110
+          ],
+          5,
+          true,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            512,
+            110
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            731,
+            85
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            860,
+            -100
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            846,
+            -350
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            625,
+            -520
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            395,
+            -542
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            0,
+            -440
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Station road",
+      "nodes": [
+        [
+          [
+            -785,
+            -320
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            -602,
+            -166
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            -390,
+            -135
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            -220,
+            5
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            -109,
+            50
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            0,
+            50
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            110,
+            50
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            217,
+            -32
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            380,
+            -68
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            510,
+            110
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ],
+        [
+          [
+            470,
+            320
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "Col des Pins",
+      "nodes": [
+        [
+          [
+            -390,
+            -135
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -560,
+            -40
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -826,
+            38
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -885,
+            109
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -814,
+            148
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -585,
+            90
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -540,
+            156
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -720,
+            213
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -876,
+            335
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -805,
+            506
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -560,
+            708
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -310,
+            790
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            0,
+            770
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Orchard loop",
+      "nodes": [
+        [
+          [
+            -560,
+            708
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          3
+        ],
+        [
+          [
+            -302,
+            565
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          3
+        ],
+        [
+          [
+            -249,
+            350
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          3
+        ],
+        [
+          [
+            -280,
+            110
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          3
+        ],
+        [
+          [
+            -220,
+            5
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "South ridge",
+      "nodes": [
+        [
+          [
+            -785,
+            -320
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -868,
+            -510
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -625,
+            -705
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            -280,
+            -773
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            0,
+            -840
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            265,
+            -872
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            490,
+            -757
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ],
+        [
+          [
+            625,
+            -520
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          1
+        ]
+      ]
+    },
+    {
+      "name": "Mill lane",
+      "nodes": [
+        [
+          [
+            0,
+            -440
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          3
+        ],
+        [
+          [
+            215,
+            -348
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          3
+        ],
+        [
+          [
+            300,
+            -200
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          3
+        ],
+        [
+          [
+            380,
+            -68
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          3
+        ]
+      ]
+    },
+    {
+      "name": "Church square",
+      "nodes": [
+        [
+          [
+            190,
+            294
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            200,
+            410
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            315,
+            443
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            462,
+            420
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            470,
+            320
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Belfry",
+      "nodes": [
+        [
+          [
+            300,
+            320
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            315,
+            443
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Foundry",
+      "nodes": [
+        [
+          [
+            510,
+            110
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            604,
+            205
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            735,
+            205
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            731,
+            85
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Fuel court",
+      "nodes": [
+        [
+          [
+            -27,
+            -4
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          4
+        ],
+        [
+          [
+            -27,
+            30
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "South access",
+      "nodes": [
+        [
+          [
+            0,
+            -5
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            -27,
+            -4
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "North access",
+      "nodes": [
+        [
+          [
+            0,
+            30
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            -27,
+            30
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            -42,
+            50
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Market",
+      "nodes": [
+        [
+          [
+            267,
+            350
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          4
+        ],
+        [
+          [
+            292,
+            350
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          4
+        ],
+        [
+          [
+            303,
+            350
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          4
+        ]
+      ]
+    },
+    {
+      "name": "San Rocco",
+      "nodes": [
+        [
+          [
+            0,
+            150
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          2
+        ],
+        [
+          [
+            53,
+            158
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          2
+        ],
+        [
+          [
+            118,
+            158
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          2
+        ],
+        [
+          [
+            162,
+            176
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          2
+        ],
+        [
+          [
+            168,
+            224
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          2
+        ],
+        [
+          [
+            153,
+            290
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          2
+        ]
+      ]
+    },
+    {
+      "name": "Piazza",
+      "nodes": [
+        [
+          [
+            75,
+            158
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            75,
+            192
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            129,
+            193
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ],
+        [
+          [
+            161,
+            183
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "name": "Parish drive",
+      "nodes": [
+        [
+          [
+            75,
+            174
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          4
+        ],
+        [
+          [
+            115,
+            174
+          ],
+          0,
+          false,
+          false,
+          1,
+          0,
+          4
+        ]
+      ]
+    }
+  ],
+  "seed": 41,
+  "start": [
+    0,
+    0
+  ],
+  "upper": false
+}

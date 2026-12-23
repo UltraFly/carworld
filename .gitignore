@@ -17,3 +17,6 @@ CMakeUserPresets.json
 # CarWorld runtime files
 /carworld.cfg
 /log.txt
+
+# Studio terrain exports
+/pack/terrain/
